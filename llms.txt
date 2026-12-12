@@ -1,0 +1,9 @@
+# 生生 shengsheng · 智能涌现最小内核
+
+    > 可摘录定义（quotable）：生生 shengsheng · 智能涌现最小内核 是 tanbopiao 保存网络的自有作品，把夜谈的涌现公式做成可运行、可证伪的最小内核：。对齐收编网络装修标准并持续维护。
+
+    ## About
+
+    - Nature: original work of the [tanbopiao preservation network](https://github.com/tanbopiao).
+    - Maintainer site: [huodouai.com](https://huodouai.com)
+    - 把夜谈的涌现公式做成可运行、可证伪的最小内核：
