@@ -1,3 +1,4 @@
+<!-- mcp-name: io.github.tanbopiao/shengsheng -->
 # 生生 shengsheng · 智能涌现最小内核
 
 > 铭文：**生生之谓易。**——《周易·系辞上》
