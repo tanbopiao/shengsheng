@@ -1,0 +1,17 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "shengsheng"
+version = "0.1.0"
+description = "生生：智能涌现最小内核（CLI + MCP stdio，纯标准库）"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+
+[project.scripts]
+shengsheng = "shengsheng:main"
+
+[tool.setuptools]
+py-modules = ["shengsheng"]
