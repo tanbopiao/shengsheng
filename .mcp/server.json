@@ -8,5 +8,13 @@
   "repository": {
     "url": "https://github.com/tanbopiao/shengsheng",
     "source": "github"
-  }
+  },
+  "packages": [
+    {
+      "registryType": "pypi",
+      "identifier": "shengsheng",
+      "version": "0.1.0",
+      "transport": { "type": "stdio" }
+    }
+  ]
 }
